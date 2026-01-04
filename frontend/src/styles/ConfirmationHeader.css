@@ -1,0 +1,173 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap');
+
+.confirmation-header {
+  position: relative;
+  padding: 80px 20px 100px;
+  background: linear-gradient(135deg, #e0f2fe 0%, #f0f9ff 100%);
+  overflow: hidden;
+  font-family: 'Poppins', sans-serif;
+}
+
+.header-background {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.sparkles {
+  position: absolute;
+  top: 20%;
+  left: 15%;
+  width: 250px;
+  height: 250px;
+  background: radial-gradient(circle, rgba(255,255,255,0.9) 2px, transparent 3px);
+  background-size: 30px 30px;
+  opacity: 0.5;
+  animation: floatSlow 18s linear infinite;
+}
+
+.celebration-dots {
+  position: absolute;
+  top: 10%;
+  right: 10%;
+  width: 200px;
+  height: 200px;
+  background: radial-gradient(circle, rgba(59,130,246,0.25) 2px, transparent 3px);
+  background-size: 25px 25px;
+  animation: floatReverse 22s linear infinite;
+}
+
+.clouds {
+  position: absolute;
+  bottom: -40px;
+  left: 0;
+  width: 100%;
+  height: 140px;
+  background: linear-gradient(to top, rgba(255,255,255,0.9), transparent);
+  border-radius: 50% 50% 0 0;
+}
+
+@keyframes floatSlow {
+  from { transform: translateY(0) translateX(0); }
+  to { transform: translateY(60px) translateX(60px); }
+}
+
+@keyframes floatReverse {
+  from { transform: translateY(0) translateX(0); }
+  to { transform: translateY(-60px) translateX(-60px); }
+}
+
+.header-content {
+  position: relative;
+  z-index: 2;
+  max-width: 900px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.success-icon {
+  margin-bottom: 25px;
+}
+
+.checkmark-circle {
+  width: 90px;
+  height: 90px;
+  background: linear-gradient(135deg, #22c55e 0%, #16a34a 100%);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto;
+  box-shadow: 0 15px 30px rgba(34, 197, 94, 0.35);
+  animation: popIn 0.6s ease-out;
+}
+
+.checkmark {
+  color: white;
+  font-size: 3rem;
+  font-weight: 800;
+  line-height: 1;
+}
+
+@keyframes popIn {
+  0% {
+    transform: scale(0.6);
+    opacity: 0;
+  }
+  80% {
+    transform: scale(1.05);
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+.header-title {
+  font-size: clamp(2.2rem, 5vw, 3rem);
+  font-weight: 800;
+  color: #1e293b;
+  margin-bottom: 12px;
+}
+
+.header-subtitle {
+  font-size: clamp(1rem, 2vw, 1.2rem);
+  color: #475569;
+  max-width: 650px;
+  margin: 0 auto;
+  line-height: 1.6;
+}
+
+@media (max-width: 768px) {
+  .confirmation-header {
+    padding: 70px 15px 90px;
+  }
+
+  .checkmark-circle {
+    width: 75px;
+    height: 75px;
+  }
+
+  .checkmark {
+    font-size: 2.5rem;
+  }
+}
+
+@media (max-width: 576px) {
+  .confirmation-header {
+    padding: 60px 12px 80px;
+  }
+
+  .header-title {
+    font-size: 1.9rem;
+  }
+
+  .header-subtitle {
+    font-size: 0.95rem;
+  }
+}
+
+@media (max-width: 425px) {
+  .confirmation-header {
+    padding: 55px 10px 70px;
+  }
+
+  .checkmark-circle {
+    width: 65px;
+    height: 65px;
+  }
+
+  .checkmark {
+    font-size: 2.2rem;
+  }
+}
+
+@media (max-width: 320px) {
+  .header-title {
+    font-size: 1.6rem;
+  }
+
+  .header-subtitle {
+    font-size: 0.9rem;
+  }
+}

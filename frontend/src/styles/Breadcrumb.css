@@ -1,0 +1,97 @@
+.breadcrumb {
+  background: white;
+  padding: 15px 0;
+  border-bottom: 1px solid #f1f5f9;
+  margin-bottom: 20px;
+}
+
+.breadcrumb-container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 20px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.breadcrumb-link {
+  color: #3b82f6;
+  text-decoration: none;
+  font-size: 0.9rem;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.breadcrumb-link:hover {
+  color: #1d4ed8;
+  text-decoration: underline;
+}
+
+.breadcrumb-separator {
+  color: #94a3b8;
+  font-size: 0.9rem;
+}
+
+.breadcrumb-current {
+  color: #64748b;
+  font-size: 0.9rem;
+  font-weight: 500;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 300px;
+}
+
+@media (max-width: 768px) {
+  .breadcrumb {
+    padding: 12px 0;
+  }
+  
+  .breadcrumb-container {
+    padding: 0 15px;
+  }
+  
+  .breadcrumb-link,
+  .breadcrumb-separator,
+  .breadcrumb-current {
+    font-size: 0.85rem;
+  }
+  
+  .breadcrumb-current {
+    max-width: 200px;
+  }
+}
+
+@media (max-width: 576px) {
+  .breadcrumb-container {
+    padding: 0 12px;
+    gap: 8px;
+  }
+  
+  .breadcrumb-link,
+  .breadcrumb-separator,
+  .breadcrumb-current {
+    font-size: 0.8rem;
+  }
+  
+  .breadcrumb-current {
+    max-width: 150px;
+  }
+}
+
+@media (max-width: 320px) {
+  .breadcrumb-container {
+    padding: 0 10px;
+  }
+  
+  .breadcrumb-link,
+  .breadcrumb-separator,
+  .breadcrumb-current {
+    font-size: 0.75rem;
+  }
+  
+  .breadcrumb-current {
+    max-width: 120px;
+  }
+}

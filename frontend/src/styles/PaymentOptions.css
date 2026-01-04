@@ -1,0 +1,408 @@
+.payment-options {
+  background: white;
+  border-radius: 20px;
+  padding: 30px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+  border: 1px solid #e2e8f0;
+}
+
+.payment-methods {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.payment-method {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 18px 20px;
+  border: 2px solid #e2e8f0;
+  border-radius: 12px;
+  background: white;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  user-select: none;
+}
+
+.payment-method:hover:not(.selected):not(.disabled) {
+  border-color: #93c5fd;
+  background: #f8fafc;
+}
+
+.payment-method.selected {
+  border-color: #3b82f6;
+  background: #eff6ff;
+}
+
+.payment-method.disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.payment-radio {
+  width: 20px;
+  height: 20px;
+  accent-color: #3b82f6;
+  cursor: pointer;
+}
+
+.payment-method.disabled .payment-radio {
+  cursor: not-allowed;
+}
+
+.method-icon {
+  font-size: 1.5rem;
+  flex-shrink: 0;
+}
+
+.method-name {
+  font-size: 1.1rem;
+  color: #334155;
+  font-weight: 600;
+  flex: 1;
+}
+
+.payment-method.selected .method-name {
+  color: #1d4ed8;
+}
+
+.card-details {
+  background: #f8fafc;
+  border-radius: 15px;
+  padding: 25px;
+  margin-bottom: 25px;
+  border: 1px solid #e2e8f0;
+}
+
+.card-input-group {
+  margin-bottom: 20px;
+}
+
+.card-input-group:last-child {
+  margin-bottom: 0;
+}
+
+.card-label {
+  display: block;
+  font-size: 0.95rem;
+  color: #475569;
+  font-weight: 500;
+  margin-bottom: 8px;
+}
+
+.card-input {
+  width: 100%;
+  padding: 15px 20px;
+  border: 2px solid #e2e8f0;
+  border-radius: 12px;
+  font-size: 1rem;
+  font-family: 'Poppins', sans-serif;
+  color: #334155;
+  outline: none;
+  transition: all 0.3s ease;
+  background: white;
+}
+
+.card-input:focus {
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
+}
+
+.card-input:disabled {
+  background: #f1f5f9;
+  cursor: not-allowed;
+  opacity: 0.7;
+}
+
+.card-icons {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.card-icon {
+  padding: 8px 15px;
+  background: white;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  font-size: 0.85rem;
+  color: #64748b;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.card-icon.visa {
+  color: #1a1f71;
+}
+
+.card-icon.mastercard {
+  color: #eb001b;
+}
+
+.card-icon.rupay {
+  color: #003087;
+}
+
+.card-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.card-input-group.half {
+  margin-bottom: 0;
+}
+
+.upi-details {
+  background: #f8fafc;
+  border-radius: 15px;
+  padding: 25px;
+  margin-bottom: 25px;
+  border: 1px solid #e2e8f0;
+}
+
+.upi-info {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.upi-icon {
+  font-size: 2rem;
+  flex-shrink: 0;
+}
+
+.upi-text {
+  flex: 1;
+}
+
+.upi-title {
+  font-size: 1.2rem;
+  color: #334155;
+  font-weight: 600;
+  margin-bottom: 5px;
+}
+
+.upi-description {
+  font-size: 0.95rem;
+  color: #64748b;
+  line-height: 1.5;
+}
+
+.qr-placeholder {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  padding: 30px;
+  background: white;
+  border-radius: 12px;
+  border: 2px dashed #e2e8f0;
+}
+
+.qr-code {
+  width: 150px;
+  height: 150px;
+  background: linear-gradient(45deg, #f3f4f6, #e5e7eb, #f3f4f6);
+  border-radius: 10px;
+  position: relative;
+  overflow: hidden;
+}
+
+.qr-code::before {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 100px;
+  height: 100px;
+  background: 
+    repeating-linear-gradient(90deg, #000, #000 2px, transparent 2px, transparent 8px),
+    repeating-linear-gradient(0deg, #000, #000 2px, transparent 2px, transparent 8px);
+  background-size: 10px 10px;
+  opacity: 0.2;
+}
+
+.qr-text {
+  font-size: 0.95rem;
+  color: #64748b;
+  font-weight: 500;
+}
+
+.security-badge {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 15px;
+  background: linear-gradient(135deg, #f0fdf4 0%, #dcfce7 100%);
+  border-radius: 12px;
+  border: 1px solid #bbf7d0;
+}
+
+.security-icon {
+  font-size: 1.5rem;
+  flex-shrink: 0;
+}
+
+.security-text {
+  font-size: 0.95rem;
+  color: #166534;
+  font-weight: 600;
+}
+
+/* ===== RESPONSIVE DESIGN ===== */
+@media (max-width: 768px) {
+  .payment-options {
+    padding: 25px;
+    border-radius: 15px;
+  }
+  
+  .card-details,
+  .upi-details {
+    padding: 20px;
+  }
+  
+  .card-row {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+  
+  .card-input {
+    padding: 14px 18px;
+  }
+  
+  .upi-info {
+    flex-direction: column;
+    text-align: center;
+    gap: 10px;
+  }
+  
+  .qr-placeholder {
+    padding: 25px;
+  }
+  
+  .qr-code {
+    width: 120px;
+    height: 120px;
+  }
+}
+
+@media (max-width: 576px) {
+  .payment-options {
+    padding: 22px;
+  }
+  
+  .payment-method {
+    padding: 16px 18px;
+  }
+  
+  .method-icon {
+    font-size: 1.3rem;
+  }
+  
+  .method-name {
+    font-size: 1rem;
+  }
+  
+  .card-details,
+  .upi-details {
+    padding: 18px;
+  }
+  
+  .card-input {
+    padding: 12px 16px;
+    font-size: 0.95rem;
+  }
+  
+  .card-label {
+    font-size: 0.9rem;
+  }
+  
+  .upi-title {
+    font-size: 1.1rem;
+  }
+  
+  .upi-description {
+    font-size: 0.9rem;
+  }
+  
+  .qr-code {
+    width: 100px;
+    height: 100px;
+  }
+  
+  .security-badge {
+    padding: 12px;
+  }
+  
+  .security-text {
+    font-size: 0.9rem;
+  }
+}
+
+@media (max-width: 425px) {
+  .payment-options {
+    padding: 20px;
+  }
+  
+  .payment-methods {
+    gap: 12px;
+  }
+  
+  .payment-method {
+    padding: 14px 16px;
+    gap: 12px;
+  }
+  
+  .method-icon {
+    font-size: 1.2rem;
+  }
+  
+  .method-name {
+    font-size: 0.95rem;
+  }
+  
+  .card-details,
+  .upi-details {
+    padding: 16px;
+  }
+  
+  .card-input-group {
+    margin-bottom: 16px;
+  }
+  
+  .card-label {
+    font-size: 0.85rem;
+  }
+  
+  .upi-title {
+    font-size: 1rem;
+  }
+  
+  .upi-description {
+    font-size: 0.85rem;
+  }
+  
+  .qr-placeholder {
+    padding: 20px;
+  }
+  
+  .qr-code {
+    width: 80px;
+    height: 80px;
+  }
+  
+  .qr-text {
+    font-size: 0.85rem;
+  }
+  
+  .security-text {
+    font-size: 0.85rem;
+  }
+}

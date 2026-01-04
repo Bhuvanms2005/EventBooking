@@ -1,0 +1,231 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+.qr-code-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 25px;
+  font-family: 'Poppins', sans-serif;
+}
+
+.qr-code-container {
+  width: 100%;
+  background: white;
+  border-radius: 22px;
+  padding: 30px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.08);
+  border: 2px solid #e2e8f0;
+}
+
+.qr-code-header {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.qr-title {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: #1e293b;
+  margin-bottom: 4px;
+}
+
+.qr-subtitle {
+  font-size: 0.95rem;
+  color: #64748b;
+}
+
+.qr-code-wrapper {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  margin: 25px 0;
+}
+
+.qr-code-image {
+  width: 220px;
+  height: 220px;
+  object-fit: contain;
+  border-radius: 16px;
+  padding: 15px;
+  background: #f8fafc;
+  border: 2px dashed #cbd5f5;
+}
+
+.qr-code-overlay {
+  position: absolute;
+  bottom: -12px;
+  background: linear-gradient(135deg, #3b82f6 0%, #1d4ed8 100%);
+  padding: 6px 18px;
+  border-radius: 20px;
+  box-shadow: 0 8px 20px rgba(59, 130, 246, 0.35);
+}
+
+.qr-booking-id {
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: white;
+  letter-spacing: 0.8px;
+}
+
+.qr-instructions {
+  margin-top: 15px;
+}
+
+.instructions-title {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #334155;
+  margin-bottom: 10px;
+}
+
+.instructions-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.instruction-item {
+  font-size: 0.95rem;
+  color: #64748b;
+  line-height: 1.6;
+  padding-left: 20px;
+  position: relative;
+}
+
+.instruction-item::before {
+  content: "✔";
+  position: absolute;
+  left: 0;
+  color: #22c55e;
+  font-size: 0.85rem;
+}
+
+.download-ticket-btn {
+  background: linear-gradient(135deg, #f59e0b 0%, #d97706 100%);
+  color: white;
+  border: none;
+  padding: 16px 36px;
+  border-radius: 14px;
+  font-size: 1.05rem;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  transition: all 0.3s ease;
+  min-width: 230px;
+  justify-content: center;
+}
+
+.download-ticket-btn:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 15px 30px rgba(245, 158, 11, 0.35);
+}
+
+.download-ticket-btn:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.download-icon {
+  font-size: 1.2rem;
+}
+
+.download-spinner {
+  width: 18px;
+  height: 18px;
+  border: 3px solid rgba(255, 255, 255, 0.4);
+  border-top-color: white;
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+.ticket-tips {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+  margin-top: 10px;
+}
+
+.tip-item {
+  background: #f8fafc;
+  border-radius: 14px;
+  padding: 15px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  border: 1px solid #e2e8f0;
+}
+
+.tip-icon {
+  font-size: 1.4rem;
+}
+
+.tip-text {
+  font-size: 0.9rem;
+  color: #475569;
+  line-height: 1.4;
+}
+
+@media (max-width: 768px) {
+  .qr-code-container {
+    padding: 25px 20px;
+  }
+
+  .qr-code-image {
+    width: 200px;
+    height: 200px;
+  }
+
+  .ticket-tips {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 576px) {
+  .qr-code-image {
+    width: 180px;
+    height: 180px;
+  }
+
+  .download-ticket-btn {
+    width: 100%;
+    max-width: 300px;
+  }
+
+  .qr-title {
+    font-size: 1.25rem;
+  }
+}
+
+@media (max-width: 425px) {
+  .qr-code-container {
+    padding: 22px 16px;
+  }
+
+  .qr-code-image {
+    width: 160px;
+    height: 160px;
+  }
+
+  .instruction-item {
+    font-size: 0.9rem;
+  }
+}
+
+@media (max-width: 320px) {
+  .qr-code-image {
+    width: 140px;
+    height: 140px;
+  }
+
+  .download-ticket-btn {
+    padding: 14px 20px;
+    font-size: 0.95rem;
+  }
+}

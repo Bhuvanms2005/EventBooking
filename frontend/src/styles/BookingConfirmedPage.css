@@ -1,0 +1,360 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+.booking-confirmed-page {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #f0f9ff 0%, #e0f2fe 100%);
+  min-height: 100vh;
+}
+
+.container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.breadcrumb {
+  background: white;
+  padding: 15px 0;
+  border-bottom: 1px solid #f1f5f9;
+}
+
+.breadcrumb-container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 20px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.breadcrumb-link {
+  color: #3b82f6;
+  font-size: 0.9rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+.breadcrumb-link:hover {
+  color: #1d4ed8;
+  text-decoration: underline;
+}
+
+.breadcrumb-separator {
+  color: #94a3b8;
+  font-size: 0.9rem;
+}
+
+.breadcrumb-current {
+  color: #64748b;
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+.confirmation-card {
+  background: white;
+  border-radius: 25px;
+  overflow: hidden;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.1);
+  margin: 40px 0;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  border: 2px solid #e2e8f0;
+}
+
+.card-left,
+.card-right {
+  padding: 40px;
+}
+
+.card-left {
+  border-right: 2px dashed #e2e8f0;
+  background: linear-gradient(135deg, #ffffff 0%, #f8fafc 100%);
+}
+
+.card-right {
+  background: white;
+}
+
+.action-buttons {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  margin: 50px 0;
+  flex-wrap: wrap;
+}
+
+.action-btn {
+  padding: 18px 40px;
+  border: none;
+  border-radius: 15px;
+  font-size: 1.1rem;
+  font-weight: 700;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  transition: all 0.3s ease;
+  min-width: 220px;
+  justify-content: center;
+}
+
+.view-bookings-btn {
+  background: linear-gradient(135deg, #3b82f6 0%, #1d4ed8 100%);
+  color: white;
+}
+
+.view-bookings-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 15px 30px rgba(59, 130, 246, 0.3);
+}
+
+.go-home-btn {
+  background: linear-gradient(135deg, #f59e0b 0%, #d97706 100%);
+  color: white;
+}
+
+.go-home-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 15px 30px rgba(245, 158, 11, 0.3);
+}
+
+.btn-icon {
+  font-size: 1.3rem;
+}
+
+.support-footer {
+  margin: 60px 0 40px;
+  padding: 30px;
+  background: white;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+  border: 2px solid #e2e8f0;
+  text-align: center;
+}
+
+.support-message {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.support-icon {
+  font-size: 2.5rem;
+  color: #3b82f6;
+}
+
+.support-content {
+  text-align: left;
+}
+
+.support-title {
+  font-size: 1.3rem;
+  color: #1e293b;
+  font-weight: 700;
+  margin-bottom: 5px;
+}
+
+.support-text {
+  font-size: 1rem;
+  color: #64748b;
+  line-height: 1.6;
+}
+
+.support-email {
+  color: #3b82f6;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.support-email:hover {
+  text-decoration: underline;
+}
+
+.loading-container {
+  padding: 40px 20px;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.loading-skeleton {
+  background: white;
+  border-radius: 20px;
+  padding: 30px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+}
+
+.skeleton-header {
+  height: 200px;
+  background: linear-gradient(90deg, #f0f0f0 25%, #e0e0e0 50%, #f0f0f0 75%);
+  background-size: 200% 100%;
+  animation: loading 1.5s infinite;
+  border-radius: 15px;
+  margin-bottom: 30px;
+}
+
+.skeleton-card {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+}
+
+.skeleton-left,
+.skeleton-right {
+  height: 400px;
+  background: linear-gradient(90deg, #f0f0f0 25%, #e0e0e0 50%, #f0f0f0 75%);
+  background-size: 200% 100%;
+  animation: loading 1.5s infinite;
+  border-radius: 15px;
+}
+
+@keyframes loading {
+  0% { background-position: 200% 0; }
+  100% { background-position: -200% 0; }
+}
+
+.error-container {
+  max-width: 600px;
+  margin: 100px auto;
+  text-align: center;
+  padding: 40px;
+  background: white;
+  border-radius: 20px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+}
+
+.error-icon {
+  font-size: 4rem;
+  margin-bottom: 20px;
+  opacity: 0.7;
+}
+
+.error-title {
+  font-size: 2rem;
+  color: #334155;
+  margin-bottom: 15px;
+  font-weight: 700;
+}
+
+.error-message {
+  color: #64748b;
+  margin-bottom: 30px;
+  font-size: 1.1rem;
+  line-height: 1.6;
+}
+
+.error-actions {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.action-button {
+  padding: 15px 35px;
+  border: none;
+  border-radius: 12px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  background: linear-gradient(135deg, #3b82f6 0%, #1d4ed8 100%);
+  color: white;
+}
+
+.action-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 20px rgba(59, 130, 246, 0.3);
+}
+
+.action-button.secondary {
+  background: linear-gradient(135deg, #f59e0b 0%, #d97706 100%);
+}
+
+@media (max-width: 1440px) {
+  .confirmation-card {
+    grid-template-columns: 1fr 1fr;
+  }
+  .card-left,
+  .card-right {
+    padding: 35px;
+  }
+}
+
+@media (max-width: 1024px) {
+  .confirmation-card {
+    grid-template-columns: 1fr;
+  }
+  .card-left {
+    border-right: none;
+    border-bottom: 2px dashed #e2e8f0;
+  }
+  .skeleton-card {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .container {
+    padding: 0 15px;
+  }
+  .breadcrumb-container {
+    padding: 0 15px;
+  }
+  .confirmation-card {
+    border-radius: 20px;
+    margin: 30px 0;
+  }
+  .card-left,
+  .card-right {
+    padding: 30px 25px;
+  }
+}
+
+@media (max-width: 576px) {
+  .confirmation-card {
+    border-radius: 15px;
+  }
+  .card-left,
+  .card-right {
+    padding: 25px 20px;
+  }
+  .action-buttons {
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 425px) {
+  .card-left,
+  .card-right {
+    padding: 20px 15px;
+  }
+  .action-btn {
+    width: 100%;
+    max-width: 280px;
+    font-size: 0.95rem;
+  }
+  .support-footer {
+    padding: 18px;
+  }
+  .support-title {
+    font-size: 1.05rem;
+  }
+  .support-text {
+    font-size: 0.9rem;
+  }
+}
+
+@media (max-width: 320px) {
+  .card-left,
+  .card-right {
+    padding: 18px 12px;
+  }
+  .action-btn {
+    font-size: 0.9rem;
+    padding: 14px 20px;
+  }
+}

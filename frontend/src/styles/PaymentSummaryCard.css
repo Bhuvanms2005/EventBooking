@@ -1,0 +1,280 @@
+.payment-summary-card {
+  background: white;
+  border-radius: 20px;
+  padding: 30px;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.1);
+  border: 2px solid #e2e8f0;
+}
+
+.summary-title {
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: #1e293b;
+  margin-bottom: 25px;
+  text-align: center;
+  padding-bottom: 15px;
+  border-bottom: 3px solid #f1f5f9;
+}
+
+.summary-content {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.summary-section {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.section-title {
+  font-size: 1.1rem;
+  color: #334155;
+  font-weight: 700;
+  margin-bottom: 5px;
+}
+
+.summary-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 12px 0;
+  border-bottom: 1px solid #f1f5f9;
+}
+
+.summary-item:last-child {
+  border-bottom: none;
+}
+
+.item-label {
+  font-size: 0.95rem;
+  color: #64748b;
+  font-weight: 500;
+  flex: 1;
+}
+
+.item-value {
+  font-size: 1rem;
+  color: #334155;
+  font-weight: 600;
+  text-align: right;
+  max-width: 60%;
+  word-break: break-word;
+}
+
+.summary-divider {
+  height: 2px;
+  background: linear-gradient(90deg, transparent, #e2e8f0, transparent);
+  margin: 5px 0;
+}
+
+.summary-total {
+  padding: 20px;
+  background: linear-gradient(135deg, #f8fafc 0%, #e2e8f0 100%);
+  border-radius: 15px;
+  border: 2px solid #e2e8f0;
+}
+
+.total-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.total-label {
+  font-size: 1.2rem;
+  color: #1e293b;
+  font-weight: 700;
+}
+
+.total-value {
+  font-size: 1.8rem;
+  color: #3b82f6;
+  font-weight: 800;
+}
+
+.tax-note {
+  font-size: 0.85rem;
+  color: #64748b;
+  text-align: center;
+  font-style: italic;
+  margin-top: 10px;
+}
+
+.security-indicator {
+  margin: 30px 0;
+  padding: 20px;
+  background: linear-gradient(135deg, #f0fdf4 0%, #d1fae5 100%);
+  border-radius: 15px;
+  border: 2px solid #bbf7d0;
+}
+
+.security-badge {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.security-check {
+  font-size: 2rem;
+  flex-shrink: 0;
+}
+
+.security-text {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.security-title {
+  font-size: 1.1rem;
+  color: #166534;
+  font-weight: 700;
+}
+
+.security-subtitle {
+  font-size: 0.9rem;
+  color: #059669;
+  font-weight: 500;
+}
+
+.payment-tips {
+  margin-top: 25px;
+  padding: 20px;
+  background: #fef3c7;
+  border-radius: 15px;
+  border: 2px solid #fde68a;
+}
+
+.tips-title {
+  font-size: 1.1rem;
+  color: #92400e;
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+
+.tips-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.tip-item {
+  font-size: 0.9rem;
+  color: #92400e;
+  padding-left: 20px;
+  position: relative;
+}
+
+.tip-item::before {
+  content: '💡';
+  position: absolute;
+  left: 0;
+  top: 0;
+}
+
+/* ===== RESPONSIVE DESIGN ===== */
+@media (max-width: 1024px) {
+  .payment-summary-card {
+    padding: 25px;
+  }
+  
+  .summary-title {
+    font-size: 1.3rem;
+    margin-bottom: 20px;
+  }
+  
+  .total-value {
+    font-size: 1.6rem;
+  }
+  
+  .security-indicator {
+    margin: 25px 0;
+    padding: 18px;
+  }
+}
+
+@media (max-width: 768px) {
+  .payment-summary-card {
+    border-radius: 15px;
+  }
+}
+
+@media (max-width: 576px) {
+  .payment-summary-card {
+    padding: 22px;
+  }
+  
+  .summary-title {
+    font-size: 1.2rem;
+  }
+  
+  .section-title {
+    font-size: 1rem;
+  }
+  
+  .item-label {
+    font-size: 0.9rem;
+  }
+  
+  .item-value {
+    font-size: 0.95rem;
+  }
+  
+  .total-label {
+    font-size: 1.1rem;
+  }
+  
+  .total-value {
+    font-size: 1.4rem;
+  }
+  
+  .security-title {
+    font-size: 1rem;
+  }
+  
+  .security-subtitle {
+    font-size: 0.85rem;
+  }
+  
+  .tips-title {
+    font-size: 1rem;
+  }
+  
+  .tip-item {
+    font-size: 0.85rem;
+  }
+}
+
+@media (max-width: 425px) {
+  .payment-summary-card {
+    padding: 20px;
+  }
+  
+  .summary-item {
+    flex-direction: column;
+    gap: 5px;
+  }
+  
+  .item-value {
+    text-align: left;
+    max-width: 100%;
+  }
+  
+  .total-item {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+  
+  .security-badge {
+    flex-direction: column;
+    text-align: center;
+    gap: 10px;
+  }
+}
